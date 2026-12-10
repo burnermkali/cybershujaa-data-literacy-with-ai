@@ -27,6 +27,7 @@ This repo gives you one month of made-up spending data with a few problems hidde
 | [`CLAUDE.md`](CLAUDE.md) | Example project instructions for Claude Code |
 | [`AGENTS.md`](AGENTS.md) | The same instructions for Codex and other agents that read `AGENTS.md` |
 | [`.claude/skills/`](.claude/skills) | Three example skills: `data-check`, `verify-totals`, `explain-a-chart` |
+| [`slides/`](slides) | The session slides as a small web app (see [View the slides](#view-the-slides)) |
 
 The data is invented. No real person's spending is in it.
 
@@ -194,6 +195,18 @@ A good prompt is half the job. The other half is what the AI can see:
 4. Use the prompts in [`prompts.md`](prompts.md), then write one sentence summarising the key finding.
 
 Before you paste real data into a public AI tool, remove ID numbers, phone numbers, names and anything else private. Practise on made-up data first.
+
+## View the slides
+
+The slides are a React app. You need [Node.js](https://nodejs.org) 18 or newer.
+
+```bash
+cd slides
+npm install
+npm run dev
+```
+
+Then open the address it prints (usually http://localhost:8080).
 
 ## Using the example skills
 
